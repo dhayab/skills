@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Productivity",
+      "description": "Turn meeting transcripts into structured, actionable notes.",
+      "skills": ["retrace"]
+    }
+  ],
+  "notGrouped": "bottom"
+}
